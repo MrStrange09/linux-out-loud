@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Linux Out Loud</title>
+  <link>https://mrstrange09.github.io/linux-out-loud/</link>
+  <language>en</language>
+  <description>A complete Linux course to listen to while walking: concepts and commands, from the shell to the kernel, networking, security and embedded firmware. Each episode ends with spoken recall questions.</description>
+  <itunes:author>Linux Out Loud</itunes:author>
+  <itunes:type>serial</itunes:type>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:category text="Technology"/>
+  <item>
+    <title>01 What Linux really is</title>
+    <description>Getting your bearings. Let&#x27;s start with a question that sounds simple and isn&#x27;t.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/01.mp3" length="2759831" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-01</guid>
+    <pubDate>Tue, 01 Dec 2026 06:01:00 +0000</pubDate>
+    <itunes:episode>1</itunes:episode>
+    <itunes:duration>551</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-01</link>
+  </item>
+  <item>
+    <title>02 The terminal and the shell</title>
+    <description>Getting your bearings. People use the words terminal, console, shell and command line as if they meant the same thing.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/02.mp3" length="3219897" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-02</guid>
+    <pubDate>Tue, 01 Dec 2026 06:02:00 +0000</pubDate>
+    <itunes:episode>2</itunes:episode>
+    <itunes:duration>643</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-02</link>
+  </item>
+  <item>
+    <title>03 The filesystem tree</title>
+    <description>Getting your bearings. On Windows, every disk gets its own letter: C, D, E.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/03.mp3" length="3044034" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-03</guid>
+    <pubDate>Tue, 01 Dec 2026 06:03:00 +0000</pubDate>
+    <itunes:episode>3</itunes:episode>
+    <itunes:duration>608</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-03</link>
+  </item>
+  <item>
+    <title>04 Working with files and directories</title>
+    <description>Getting your bearings. Now that you can move around the tree, let&#x27;s create, inspect, copy, move and delete things.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/04.mp3" length="3428433" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-04</guid>
+    <pubDate>Tue, 01 Dec 2026 06:04:00 +0000</pubDate>
+    <itunes:episode>4</itunes:episode>
+    <itunes:duration>685</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-04</link>
+  </item>
+  <item>
+    <title>05 Your built-in manual</title>
+    <description>Getting your bearings. This is the most important chapter in the book, and it&#x27;s about a skill, not a command.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/05.mp3" length="3268179" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-05</guid>
+    <pubDate>Tue, 01 Dec 2026 06:05:00 +0000</pubDate>
+    <itunes:episode>5</itunes:episode>
+    <itunes:duration>653</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-05</link>
+  </item>
+  <item>
+    <title>06 Streams, redirection and pipes</title>
+    <description>Text, streams and pipelines. This chapter is where Linux stops being a list of commands and becomes a language.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/06.mp3" length="3517679" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-06</guid>
+    <pubDate>Tue, 01 Dec 2026 06:06:00 +0000</pubDate>
+    <itunes:episode>6</itunes:episode>
+    <itunes:duration>703</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-06</link>
+  </item>
+  <item>
+    <title>07 The text toolkit</title>
+    <description>Text, streams and pipelines. Linux is full of text: config files, logs, command output, CSV exports, the contents of /proc.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/07.mp3" length="3047755" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-07</guid>
+    <pubDate>Tue, 01 Dec 2026 06:07:00 +0000</pubDate>
+    <itunes:episode>7</itunes:episode>
+    <itunes:duration>609</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-07</link>
+  </item>
+  <item>
+    <title>08 Patterns with regex, sed and awk</title>
+    <description>Text, streams and pipelines. So far we&#x27;ve searched for fixed words.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/08.mp3" length="3260864" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-08</guid>
+    <pubDate>Tue, 01 Dec 2026 06:08:00 +0000</pubDate>
+    <itunes:episode>8</itunes:episode>
+    <itunes:duration>651</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-08</link>
+  </item>
+  <item>
+    <title>09 Editing files in the terminal</title>
+    <description>Text, streams and pipelines. Sooner or later you&#x27;ll need to edit a file on a machine with no graphical desktop: a server over SSH, a recovery shell, or a router where the only editor is a tiny vi.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/09.mp3" length="3084405" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-09</guid>
+    <pubDate>Tue, 01 Dec 2026 06:09:00 +0000</pubDate>
+    <itunes:episode>9</itunes:episode>
+    <itunes:duration>616</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-09</link>
+  </item>
+  <item>
+    <title>10 Users, groups and sudo</title>
+    <description>Users and permissions. Linux was built from the start as a multi-user system: many people, and many programs, sharing one machine without being able to read each other&#x27;s files or break each other&#x27;s work.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/10.mp3" length="3727161" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-10</guid>
+    <pubDate>Tue, 01 Dec 2026 06:10:00 +0000</pubDate>
+    <itunes:episode>10</itunes:episode>
+    <itunes:duration>744</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-10</link>
+  </item>
+  <item>
+    <title>11 Permissions in depth</title>
+    <description>Users and permissions. Every file and directory carries a small set of rules saying who may do what with it.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/11.mp3" length="3728480" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-11</guid>
+    <pubDate>Tue, 01 Dec 2026 06:11:00 +0000</pubDate>
+    <itunes:episode>11</itunes:episode>
+    <itunes:duration>745</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-11</link>
+  </item>
+  <item>
+    <title>12 Processes</title>
+    <description>Processes and software. A program is a file sitting on disk.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/12.mp3" length="3717418" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-12</guid>
+    <pubDate>Tue, 01 Dec 2026 06:12:00 +0000</pubDate>
+    <itunes:episode>12</itunes:episode>
+    <itunes:duration>742</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-12</link>
+  </item>
+  <item>
+    <title>13 Signals and job control</title>
+    <description>Processes and software. Processes need a way to be told things: stop, pause, continue, reload your settings, your child has finished.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/13.mp3" length="3276832" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-13</guid>
+    <pubDate>Tue, 01 Dec 2026 06:13:00 +0000</pubDate>
+    <itunes:episode>13</itunes:episode>
+    <itunes:duration>654</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-13</link>
+  </item>
+  <item>
+    <title>14 Installing software</title>
+    <description>Processes and software. On Windows you download an installer from a website.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/14.mp3" length="3610882" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-14</guid>
+    <pubDate>Tue, 01 Dec 2026 06:14:00 +0000</pubDate>
+    <itunes:episode>14</itunes:episode>
+    <itunes:duration>721</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-14</link>
+  </item>
+  <item>
+    <title>15 Services and systemd</title>
+    <description>Processes and software. A Linux machine runs dozens of programs that nobody started by hand: the SSH server, the network manager, the logging daemon, the scheduler, the web server.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/15.mp3" length="3539291" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-15</guid>
+    <pubDate>Tue, 01 Dec 2026 06:15:00 +0000</pubDate>
+    <itunes:episode>15</itunes:episode>
+    <itunes:duration>707</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-15</link>
+  </item>
+  <item>
+    <title>16 Logs and the troubleshooting mindset</title>
+    <description>Processes and software. When something breaks on Linux, the system almost always tells you why.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/16.mp3" length="3510238" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-16</guid>
+    <pubDate>Tue, 01 Dec 2026 06:16:00 +0000</pubDate>
+    <itunes:episode>16</itunes:episode>
+    <itunes:duration>701</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-16</link>
+  </item>
+  <item>
+    <title>17 Devices and drivers</title>
+    <description>Under the hood. Your computer is full of hardware: disks, a keyboard, USB ports, a network card, a GPU, sensors.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/17.mp3" length="3717188" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-17</guid>
+    <pubDate>Tue, 01 Dec 2026 06:17:00 +0000</pubDate>
+    <itunes:episode>17</itunes:episode>
+    <itunes:duration>742</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-17</link>
+  </item>
+  <item>
+    <title>18 Disks, filesystems and mounting</title>
+    <description>Under the hood. A brand-new disk is just a long row of empty blocks.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/18.mp3" length="3711434" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-18</guid>
+    <pubDate>Tue, 01 Dec 2026 06:18:00 +0000</pubDate>
+    <itunes:episode>18</itunes:episode>
+    <itunes:duration>741</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-18</link>
+  </item>
+  <item>
+    <title>19 How files really work</title>
+    <description>Under the hood. You&#x27;ve been using files for eighteen chapters.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/19.mp3" length="3527040" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-19</guid>
+    <pubDate>Tue, 01 Dec 2026 06:19:00 +0000</pubDate>
+    <itunes:episode>19</itunes:episode>
+    <itunes:duration>704</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-19</link>
+  </item>
+  <item>
+    <title>20 The boot process</title>
+    <description>Under the hood. What happens between pressing the power button and seeing a login prompt? It&#x27;s a relay race: each stage does a little work, finds the next stage, checks it, and hands over control.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/20.mp3" length="3695683" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-20</guid>
+    <pubDate>Tue, 01 Dec 2026 06:20:00 +0000</pubDate>
+    <itunes:episode>20</itunes:episode>
+    <itunes:duration>738</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-20</link>
+  </item>
+  <item>
+    <title>21 The kernel, system calls and modules</title>
+    <description>Under the hood. We&#x27;ve met the kernel many times as the program that does the real work.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/21.mp3" length="3825313" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-21</guid>
+    <pubDate>Tue, 01 Dec 2026 06:21:00 +0000</pubDate>
+    <itunes:episode>21</itunes:episode>
+    <itunes:duration>764</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-21</link>
+  </item>
+  <item>
+    <title>22 Memory and performance</title>
+    <description>Under the hood. &quot;The server is slow.&quot; It&#x27;s the most common complaint in operations and a classic interview scenario.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/22.mp3" length="3577491" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-22</guid>
+    <pubDate>Tue, 01 Dec 2026 06:22:00 +0000</pubDate>
+    <itunes:episode>22</itunes:episode>
+    <itunes:duration>714</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-22</link>
+  </item>
+  <item>
+    <title>23 How networks work</title>
+    <description>Networking. Almost everything interesting a Linux machine does involves a network: serving web pages, receiving SSH logins, fetching updates, phoning home to a cloud service.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/23.mp3" length="4557545" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-23</guid>
+    <pubDate>Tue, 01 Dec 2026 06:23:00 +0000</pubDate>
+    <itunes:episode>23</itunes:episode>
+    <itunes:duration>910</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-23</link>
+  </item>
+  <item>
+    <title>24 Configuring and inspecting the network</title>
+    <description>Networking. With the concepts in place, let&#x27;s get practical.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/24.mp3" length="3860630" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-24</guid>
+    <pubDate>Tue, 01 Dec 2026 06:24:00 +0000</pubDate>
+    <itunes:episode>24</itunes:episode>
+    <itunes:duration>771</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-24</link>
+  </item>
+  <item>
+    <title>25 DNS, names on the network</title>
+    <description>Networking. Humans remember names; networks route numbers.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/25.mp3" length="3486924" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-25</guid>
+    <pubDate>Tue, 01 Dec 2026 06:25:00 +0000</pubDate>
+    <itunes:episode>25</itunes:episode>
+    <itunes:duration>696</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-25</link>
+  </item>
+  <item>
+    <title>26 SSH and remote work</title>
+    <description>Networking. Most Linux machines you&#x27;ll ever work on have no screen: cloud servers, lab machines, build boxes, embedded devices on your bench.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/26.mp3" length="3712143" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-26</guid>
+    <pubDate>Tue, 01 Dec 2026 06:26:00 +0000</pubDate>
+    <itunes:episode>26</itunes:episode>
+    <itunes:duration>741</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-26</link>
+  </item>
+  <item>
+    <title>27 Firewalls and watching traffic</title>
+    <description>Networking. A firewall decides which packets may enter, leave or pass through a machine.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/27.mp3" length="3712514" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-27</guid>
+    <pubDate>Tue, 01 Dec 2026 06:27:00 +0000</pubDate>
+    <itunes:episode>27</itunes:episode>
+    <itunes:duration>741</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-27</link>
+  </item>
+  <item>
+    <title>28 Shell scripting, part one</title>
+    <description>Automation. Anything you type at the prompt, you can save in a file and run again.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/28.mp3" length="3784221" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-28</guid>
+    <pubDate>Tue, 01 Dec 2026 06:28:00 +0000</pubDate>
+    <itunes:episode>28</itunes:episode>
+    <itunes:duration>756</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-28</link>
+  </item>
+  <item>
+    <title>29 Shell scripting, part two</title>
+    <description>Automation. A script that works when you test it is easy.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/29.mp3" length="3648485" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-29</guid>
+    <pubDate>Tue, 01 Dec 2026 06:29:00 +0000</pubDate>
+    <itunes:episode>29</itunes:episode>
+    <itunes:duration>729</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-29</link>
+  </item>
+  <item>
+    <title>30 Archives, compression and backups</title>
+    <description>Automation. Sooner or later you&#x27;ll need to bundle files together, shrink them, move them, and keep safe copies.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/30.mp3" length="3636842" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-30</guid>
+    <pubDate>Tue, 01 Dec 2026 06:30:00 +0000</pubDate>
+    <itunes:episode>30</itunes:episode>
+    <itunes:duration>726</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-30</link>
+  </item>
+  <item>
+    <title>31 Security thinking and hardening</title>
+    <description>Security and your career. Every chapter so far has had a security angle: permissions, setuid, sudo rules, listening ports, logs.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/31.mp3" length="4003446" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-31</guid>
+    <pubDate>Tue, 01 Dec 2026 06:31:00 +0000</pubDate>
+    <itunes:episode>31</itunes:episode>
+    <itunes:duration>800</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-31</link>
+  </item>
+  <item>
+    <title>32 Containers from the inside</title>
+    <description>Security and your career. Containers, made famous by Docker, have changed how software is shipped.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/32.mp3" length="3297135" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-32</guid>
+    <pubDate>Tue, 01 Dec 2026 06:32:00 +0000</pubDate>
+    <itunes:episode>32</itunes:episode>
+    <itunes:duration>658</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-32</link>
+  </item>
+  <item>
+    <title>33 Embedded Linux and firmware</title>
+    <description>Security and your career. This is the chapter the whole book has been building towards.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/33.mp3" length="5088726" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-33</guid>
+    <pubDate>Tue, 01 Dec 2026 06:33:00 +0000</pubDate>
+    <itunes:episode>33</itunes:episode>
+    <itunes:duration>1016</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-33</link>
+  </item>
+  <item>
+    <title>34 The &quot;How do I…&quot; handbook</title>
+    <description>Security and your career. This last chapter is a reference, not a lesson.</description>
+    <enclosure url="https://mrstrange09.github.io/linux-out-loud/audio/34.mp3" length="309150" type="audio/mpeg"/>
+    <guid isPermaLink="false">linux-out-loud-34</guid>
+    <pubDate>Tue, 01 Dec 2026 06:34:00 +0000</pubDate>
+    <itunes:episode>34</itunes:episode>
+    <itunes:duration>61</itunes:duration>
+    <link>https://mrstrange09.github.io/linux-out-loud/#ch-34</link>
+  </item>
+</channel>
+</rss>
